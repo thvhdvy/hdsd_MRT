@@ -405,7 +405,7 @@ html, body {
   height: 32px;
   border-radius: 50%;
   background: var(--pair-color);
-  color: #11131f;
+  color: white;
   font-weight: 800;
   font-size: 0.95rem;
   display: grid;

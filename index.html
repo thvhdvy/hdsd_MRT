@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Microsoft Teams Rooms — Hướng dẫn nhanh Digital Signage</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Nền lụa sóng Fluent chuyển động liên tục -->
+  <div class="fluent-bg" aria-hidden="true">
+    <div class="wave wave-1"></div>
+    <div class="wave wave-2"></div>
+    <div class="wave wave-3"></div>
+    <div class="noise-overlay"></div>
+  </div>
+
+  <main class="signage-viewport">
+    <!-- Header thương hiệu & thời gian thực -->
+    <header class="top-bar">
+      <div class="brand-group">
+        <!-- <div class="teams-badge">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+            <path d="M19.5 6.5h-4v-2a1.5 1.5 0 0 0-3 0v2h-6A1.5 1.5 0 0 0 5 8v9.5A2.5 2.5 0 0 0 7.5 20h9a2.5 2.5 0 0 0 2.5-2.5V8a1.5 1.5 0 0 0-1.5-1.5zM10 16H8v-5h2v5zm6 0h-4v-5h4v5z"/>
+          </svg>
+        </div> -->
+        <div>
+          <span class="eyebrow">MICROSOFT TEAMS ROOMS</span>
+          <h1 class="main-title">Hướng dẫn nhanh bảng điều khiển màn hình cảm ứng</h1>
+        </div>
+      </div>
+
+      <div class="status-group">
+        <!-- <img src="img/jabra-logo.png" alt="Jabra GN" class="partner-logo" onerror="this.style.display='none'" /> -->
+        <div class="clock-box">
+          <div id="live-time" class="time-text">08:41</div>
+          <div id="live-date" class="date-text">THỨ SÁU, 11 THÁNG 12</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Khung trình chiếu 2 Slide -->
+    <section class="slides-stage" id="slides-stage">
+      <!-- ================= SLIDE 1: MÀN HÌNH CHÍNH (6 NÚT) ================= -->
+      <article class="slide active" data-step-duration="3500">
+        <div class="slide-grid two-col">
+          <!-- Cột bánh xe lăn bên trái -->
+          <div class="content-pane">
+            <div class="pane-header">
+              <span class="step-pill">01 / 02 • MÀN HÌNH CHÍNH</span>
+              <span class="step-counter" id="counter-slide-0">1 / 6</span>
+            </div>
+            <h2>Sẵn sàng kết nối chỉ với một chạm</h2>
+
+            <div class="wheel-viewport" role="region" aria-label="Danh sách tính năng màn hình chính">
+              <div class="wheel-track">
+                <div class="wheel-item pair-indigo" data-pair="1">
+                  <span class="wheel-badge">1</span>
+                  <div class="wheel-body">
+                    <h3>Tham gia cuộc họp đã lên lịch</h3>
+                    <p>Chọn <b>Tham gia (Join)</b> trên danh sách lịch. <em>Lưu ý: Người tổ chức cần đặt phòng làm địa điểm cuộc họp.</em></p>
+                  </div>
+                </div>
+
+                <div class="wheel-item pair-amber" data-pair="2">
+                  <span class="wheel-badge">2</span>
+                  <div class="wheel-body">
+                    <h3>Bắt đầu cuộc họp mới</h3>
+                    <p>Bấm <b>Họp ngay (Meet now)</b> để khởi tạo cuộc gọi tức thì và mời người tham gia.</p>
+                  </div>
+                </div>
+
+                <div class="wheel-item pair-cyan" data-pair="3">
+                  <span class="wheel-badge">3</span>
+                  <div class="wheel-body">
+                    <h3>Thực hiện cuộc gọi</h3>
+                    <p>Chọn <b>Gọi (Call)</b> và bấm số điện thoại để thực hiện cuộc gọi trực tiếp.</p>
+                  </div>
+                </div>
+
+                <div class="wheel-item pair-coral" data-pair="4">
+                  <span class="wheel-badge">4</span>
+                  <div class="wheel-body">
+                    <h3>Thuyết trình & Chia sẻ</h3>
+                    <p>Cắm cáp vào bảng điều khiển để chiếu tự động hoặc chọn <b>Chia sẻ (Share)</b> trên màn hình.</p>
+                  </div>
+                </div>
+
+                <div class="wheel-item pair-emerald" data-pair="5">
+                  <span class="wheel-badge">5</span>
+                  <div class="wheel-body">
+                    <h3>Gia nhập bằng ID</h3>
+                    <p>Chọn <b>Gia nhập bằng ID (Join with an ID)</b> để vào cuộc họp không có trên lịch phòng.</p>
+                  </div>
+                </div>
+
+                <div class="wheel-item pair-violet" data-pair="6">
+                  <span class="wheel-badge">6</span>
+                  <div class="wheel-body">
+                    <h3>Xem thêm & Âm lượng</h3>
+                    <p>Chọn <b>Xem thêm (More)</b> để xem hướng dẫn thêm phòng, trợ năng, cài đặt và chỉnh âm lượng hệ thống.</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Cột hình ảnh thực tế 6 điểm đánh dấu bên phải -->
+          <!-- Cột hình ảnh thực tế 6 điểm đánh dấu bên phải -->
+          <div class="visual-pane">
+            <div class="device-frame">
+              <img src="img/home-screen.png" alt="Màn hình chính Microsoft Teams Rooms" class="real-ui-img" />
+              <!-- 1. Khung ôm nút Join -->
+              <div class="pulse-hotspot pair-indigo hotspot-square" data-pair="1" style="top: 39.2%; left: 86.9%;"></div>
+              <!-- 2. Meet now -->
+              <div class="pulse-hotspot pair-amber" data-pair="2" style="top: 36.2%; left: 16.7%;"></div>
+              <!-- 3. Call -->
+              <div class="pulse-hotspot pair-cyan" data-pair="3" style="top: 36.2%; left: 28.8%;"></div>
+              <!-- 4. Share -->
+              <div class="pulse-hotspot pair-coral" data-pair="4" style="top: 36.2%; left: 40.9%;"></div>
+              <!-- 5. Join with an ID -->
+              <div class="pulse-hotspot pair-emerald" data-pair="5" style="top: 60.8%; left: 16.7%;"></div>
+              <!-- 6. More -->
+              <div class="pulse-hotspot pair-violet" data-pair="6" style="top: 60.8%; left: 40.9%;"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ================= SLIDE 2: ĐIỀU KHIỂN CUỘC HỌP (3 NÚT + KHUNG THANH CÔNG CỤ) ================= -->
+      <article class="slide" data-step-duration="4200">
+        <div class="slide-grid two-col">
+          <!-- Cột bánh xe lăn bên trái -->
+          <div class="content-pane">
+            <div class="pane-header">
+              <span class="step-pill">02 / 02 • ĐIỀU KHIỂN CUỘC HỌP</span>
+              <span class="step-counter" id="counter-slide-1">1 / 4</span>
+            </div>
+            <h2>Quản lý người dự & Thanh điều khiển</h2>
+
+            <div class="wheel-viewport" role="region" aria-label="Danh sách điều khiển trong cuộc họp">
+              <div class="wheel-track">
+                <div class="wheel-item pair-cyan" data-pair="1">
+                  <span class="wheel-badge">1</span>
+                  <div class="wheel-body">
+                    <h3>Thêm người dự</h3>
+                    <p>Nhập tên vào thanh tìm kiếm góc trên bên phải, chọn kết quả và bấm <b>Yêu cầu tham gia</b>.</p>
+                  </div>
+                </div>
+
+                <div class="wheel-item pair-amber" data-pair="2">
+                  <span class="wheel-badge">2</span>
+                  <div class="wheel-body">
+                    <h3>Tắt tiếng người tham gia</h3>
+                    <p>Nhấn biểu tượng micrô cạnh tên từng người, hoặc chạm <b>Tắt tiếng tất cả (Mute all)</b>.</p>
+                  </div>
+                </div>
+
+                <div class="wheel-item pair-coral" data-pair="3">
+                  <span class="wheel-badge">3</span>
+                  <div class="wheel-body">
+                    <h3>Loại bỏ người dự</h3>
+                    <p>Chọn tên người tham gia trên bảng điều khiển phòng, sau đó chọn <b>Xóa khỏi cuộc họp</b>.</p>
+                  </div>
+                </div>
+
+                <div class="wheel-item pair-indigo" data-pair="4">
+                  <span class="wheel-badge">4</span>
+                  <div class="wheel-body">
+                    <h3>Thanh công cụ âm thanh, camera & chia sẻ</h3>
+                    <p>Tùy chỉnh chế độ <b>Xem</b>, <b>Emoji / Giơ tay</b>, <b>Âm lượng</b>, bật/tắt <b>Máy ảnh & Micrô</b>, <b>Chia sẻ nội dung</b> (Whiteboard, camera nội dung) hoặc <b>Rời cuộc họp</b>.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cột hình ảnh thực tế 3 nút + Khung bao thanh công cụ bên dưới -->
+          <div class="visual-pane">
+            <div class="device-frame">
+              <img src="img/meeting-controls.png" alt="Điều khiển trong cuộc họp Microsoft Teams Rooms" class="real-ui-img" />
+              <!-- 1. Search / Thêm người dự -->
+              <div class="pulse-hotspot pair-cyan hotspot-search" data-pair="1" style="top: 10.2%; right: -7.4%;"></div>
+              <!-- 2. Mute all / Tắt tiếng -->
+              <div class="pulse-hotspot pair-amber hotspot-mute" data-pair="2" style="top: 20.4%; right: -2.6%;"></div>
+              <!-- 3. Participant / Loại bỏ người dự -->
+              <div class="pulse-hotspot pair-coral hotspot-remove" data-pair="3" style="top: 42.2%; right: 14.6%;"></div>
+
+              <!-- 4. Khung bao vùng thanh công cụ bên dưới -->
+              <div class="toolbar-zone-box pair-indigo" data-pair="4" style="bottom: 2.6%; left: 1.5%; right: 1.5%; height: 13.5%;">
+                
+                <span class="zone-label">Xem • Phản ứng • Âm lượng • Camera • Micrô • Chia sẻ • Rời họp</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Footer điều hướng & Thanh tiến trình -->
+    <footer class="bottom-bar">
+      <!-- <div class="footer-note">
+        Truy cập <strong>Microsoft Teams Rooms (Windows) - Microsoft Support</strong> để biết thêm thông tin.
+      </div> -->
+      <div class="progress-dots" id="progress-dots"></div>
+    </footer>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

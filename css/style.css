@@ -400,7 +400,7 @@ html, body {
   pointer-events: none;
 }
 
-.wheel-badge {
+/* .wheel-badge {
   width: 32px;
   height: 32px;
   border-radius: 50%;
@@ -413,7 +413,23 @@ html, body {
   flex-shrink: 0;
   margin-top: 2px;
   box-shadow: 0 0 14px var(--pair-glow);
+} */
+
+.wheel-badge {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--pair-color) 68%, #000000);
+  color: white;
+  font-weight: 800;
+  font-size: 0.95rem;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+  box-shadow: 0 0 14px var(--pair-glow);
 }
+
 
 .wheel-body h3 {
   font-size: clamp(1.02rem, 1.25vw, 1.2rem);

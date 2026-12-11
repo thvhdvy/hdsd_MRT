@@ -577,7 +577,7 @@ html, body {
 .bottom-bar {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
   padding-top: 1.4vh;
   border-top: 1px solid var(--glass-border);
 }

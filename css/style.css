@@ -482,8 +482,8 @@ html, body {
 /* Điểm nhấn vòng tròn trên ảnh */
 .pulse-hotspot {
   position: absolute;
-  width: clamp(50px, 6.2cqw, 74px);
-  height: clamp(50px, 6.2cqw, 74px);
+  width: clamp(54px, 6.2cqw, 74px);
+  height: clamp(54px, 6.2cqw, 74px);
   border-radius: 50%;
   background: transparent;
   border: 2.5px solid color-mix(in srgb, var(--pair-color) 75%, transparent);
@@ -631,7 +631,7 @@ html, body {
 /* css cho nut search slide 2 */
 
 .pulse-hotspot.hotspot-search {
-  width: clamp(190px, 12.8cqw, 190px);
+  width: clamp(190px, 13cqw, 250px);
   height: clamp(28px, 4.8cqw, 60px);
   border-radius: clamp(6px, 0.9cqw, 12px);
   transform: translate(-50%, -50%);
